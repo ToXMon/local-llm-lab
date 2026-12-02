@@ -1,0 +1,19 @@
+{
+  "files": {
+    "studies/01-l4-inference-optimization/PLAN.md": "7fb85223463120b8dac9d6c17cc0d1a80c91dfa85affd1eee65a5d25300abd1d",
+    "studies/01-l4-inference-optimization/THEORY.md": "fa244a19a2ad5142d0ab632995a671a9405aa4f68babb980434a9dcb9930c53f",
+    "studies/01-l4-inference-optimization/l4-inference-results.md": "813cece2710da3fbe06ef20529b2e4e044d5647a45ee71ab76c8fad92a5f9036",
+    "studies/01-l4-inference-optimization/ledger-note.txt": "0270b58f46400451f79ecd851005caa593a8f6167ffdabb6698aa56486993e97",
+    "studies/02-mbpp-lora-training/frontier-eval/frontier-claude-opus-5-5-protocol-matched.jsonl": "91bb1eb813ec2a749bc746078f378f30664dac93c38673ef627e798b20e98029",
+    "studies/02-mbpp-lora-training/frontier-eval/results2.json": "7a4576cc7b8f54ac4c8371b3071b650a1608b464823c99e1ad02769ecb51f379",
+    "studies/02-mbpp-lora-training/frontier-eval/run2.py": "4edbe5fbae378afd99f1113393e63e633d9292687355cefa94a1c49abedf21e2",
+    "studies/02-mbpp-lora-training/lfm3-coding-receipts.md": "23c5461200b9cb0d575427e82840f1f25cab50ec7e488f5861fcd38d10fe19c3",
+    "studies/02-mbpp-lora-training/mbpp-family-results.md": "cf325a4c62cbc71b4d0343156635528ace2219e78b8253416a583588c4411138",
+    "studies/02-mbpp-lora-training/mbpp-protocol.md": "0f424a1c5fc654292cb6f647b3fdf918b0e6f5697340e289def6ac1a661ff4a6",
+    "studies/02-mbpp-lora-training/study-ledger.jsonl": "bb04ca744d3fe34244da019216924db2de59abda4a8f3d9597c625a635180167"
+  },
+  "purpose": "Publication integrity lock: SHA-256 of every locked study file. Verified by tests/verify_manifests.py and CI.",
+  "unlocked_by_design": [
+    "STATUS.md"
+  ]
+}
